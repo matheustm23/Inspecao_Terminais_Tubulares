@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['terminal_direita', 'terminal_esquerda']
+
+roboflow:
+  workspace: matheuss-workspace-d8jf5
+  project: inspecao_terminais_tubulares
+  version: 4
+  license: Private
+  url: https://app.roboflow.com/matheuss-workspace-d8jf5/inspecao_terminais_tubulares/4
